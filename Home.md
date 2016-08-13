@@ -1,0 +1,7 @@
+# Welcome to the CMaps-Property-Viewer-Sandbox wiki!
+
+This is a testing space for trying out potential options and other R&D for the Canterbury Maps replacement property viewer.
+
+## Basic Details:
+Solution is built in Angular JS v1 utilising the ESRI Angular API v2 (which utilises v4.0 of the ArcGIS API for JS).  
+
