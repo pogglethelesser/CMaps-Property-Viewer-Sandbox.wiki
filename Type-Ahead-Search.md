@@ -8,7 +8,7 @@ Controller Code:  \\app\searchbox-controller.js
 ### Dependencies
 **Settings:** \\app\app.core-searchSettings.js (lists the handler endpoint and default parameter settings).  
 **Events:** \\app\app.core-events.js  
-**Template: ** temTpl.html (currently listed in index.html as a script block).  
+**Template:** temTpl.html (currently listed in index.html as a script block).  
 **Proxy.ashx & Proxy.config:** handler that relays the service calls.  
 
 ### Known Issues
