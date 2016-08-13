@@ -3,7 +3,7 @@ This control makes ajax calls to a custom handler that acts as a restful service
 Service: http://canterburymaps.govt.nz/ViewerWebServices/Search.ashx
 
 ### Code
-Controller Code:  \\app\searchbox-controller.js
+**Controller Code:**  \\app\searchbox-controller.js
 
 ### Dependencies
 **Settings:** \\app\app.core-searchSettings.js (lists the handler endpoint and default parameter settings).  
