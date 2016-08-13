@@ -3,5 +3,5 @@
 This is a testing space for trying out potential options and other R&D for the Canterbury Maps replacement property viewer.
 
 ## Basic Details:
-Solution is built in Angular JS v1 utilising the ESRI Angular API v2 (which utilises v4.0 of the ArcGIS API for JS).  
+Solution is built in Angular JS v1 utilising the [ESRI Angular API v2](http://esri.github.io/angular-esri-map/#/home) (which utilises v4.0 of the [ArcGIS API for JS](https://developers.arcgis.com/javascript/)).  
 
