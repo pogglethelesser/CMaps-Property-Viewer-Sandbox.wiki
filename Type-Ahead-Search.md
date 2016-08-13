@@ -6,10 +6,10 @@ Service: http://canterburymaps.govt.nz/ViewerWebServices/Search.ashx
 Controller Code:  \\app\searchbox-controller.js
 
 ### Dependencies
-Settings: \\app\app.core-searchSettings.js (lists the handler endpoint and default parameter settings).
-Events: \\app\app.core-events.js
-Template:  temTpl.html (currently listed in index.html as a script block).
-Proxy.ashx & Proxy.config: handler that relays the service calls.
+Settings: \\app\app.core-searchSettings.js (lists the handler endpoint and default parameter settings).  
+Events: \\app\app.core-events.js  
+Template:  temTpl.html (currently listed in index.html as a script block).  
+Proxy.ashx & Proxy.config: handler that relays the service calls.  
 
 ### Known Issues
 * The latitude and longitude values returned in the result set json are transposed - unfortunately there are legacy apps that are also referencing this service which mean a correction has not been an option at this time.  The code in the controller switches the values to the correct order before passing it along to whatever is calling it.  
