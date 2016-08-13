@@ -2,7 +2,14 @@ This control makes ajax calls to a custom handler that acts as a restful service
 
 Service: http://canterburymaps.govt.nz/ViewerWebServices/Search.ashx
 
-Controller
+### Code
+Controller Code:  \\app\searchbox-controller.js
+
+### Dependencies
+Settings: \\app\app.core-searchSettings.js (lists the handler endpoint and default parameter settings).
+Events: \\app\app.core-events.js
+Template:  temTpl.html (currently listed in index.html as a script block).
+Proxy.ashx & Proxy.config: handler that relays the service calls.
 
 ### Known Issues
 * The latitude and longitude values returned in the result set json are transposed - unfortunately there are legacy apps that are also referencing this service which mean a correction has not been an option at this time.  The code in the controller switches the values to the correct order before passing it along to whatever is calling it.  
@@ -10,5 +17,7 @@ Controller
 * Code is using a $rootScope emit function to broadcast the location change event rather than using a service object to use as a bindable value.
 * To get around cross-origin errors the service calls a proxy page handler that relays the request instead of calling the service directly. This is adding latency to the calls (and load to the host web server).  
 
-### Future Development
+### Potential Future Development Options
 * Component could be replaced with ESRI locator widget
+* Move data request to an angular service object.
+* Rewrite as a directive
