@@ -33,6 +33,6 @@ Note:  All of the methods can also use &f=pjson parameter instead of &f=json to 
 ### Web Map Thumbnail
 The following URL pattern can be used to retrieve the thumbnail image associated with the WebMap.  It requires the thumbnail property from the webmap item description (from the groups query or from a direct item query).
 
-http://www.arcgis.com/sharing/rest/content/items/{webmapitem_guid}/{webmapitem_thumbnail_property}
+http://www.arcgis.com/sharing/rest/content/items/{webmapitem_guid}/info/{webmapitem_thumbnail_property}
 
 _Example:_ http://www.arcgis.com/sharing/rest/content/items/9ac1f8370dfe4a44808bec8fb1dccb24/info/thumbnail/Canterbury_Maps_Logo.jpg
