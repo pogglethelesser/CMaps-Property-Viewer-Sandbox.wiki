@@ -23,4 +23,8 @@ Identified parts:
 
 ## Objectives
 
-![Objectives](https://github.com/pogglethelesser/CMaps-Property-Viewer-Sandbox/blob/master/Concept_Content/Property_Viewer_Objectives.JPG?raw=true)
+### Business Objectives
+![Business Objectives](https://github.com/pogglethelesser/CMaps-Property-Viewer-Sandbox/blob/master/Concept_Content/Property_Viewer_Objectives.JPG?raw=true)
+
+### Technical Objectives
+![Technical Objectives](https://github.com/pogglethelesser/CMaps-Property-Viewer-Sandbox/blob/master/Concept_Content/Property_Viewer_Technology.JPG?raw=true)
