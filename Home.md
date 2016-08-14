@@ -22,6 +22,11 @@ Identified parts:
 * **Nearby features** - area displays info about objects that are within the vicinity of the selected property or object.  As with intersecting features default items should be relevant to the type of area i.e. if the property is in an urban area, info on things like the closest bus stop, etc are displayed.  For rural areas, the closest telemetered rainfall site, etc. Results to be displayed in similar manner to intersecting features.   
 * **Printing** - Produce a printable version of the data on screen, potentiality supplemented with more detailed info and maps.  This is a stretch goal for the POC.
 
+## Priority
+For the POC, the priority for the development is:
+
+![Development Priority](https://github.com/pogglethelesser/CMaps-Property-Viewer-Sandbox/blob/master/Concept_Content/Property_Viewer_Dev_Priority.JPG?raw=true) 
+
 ## Other Requirements
 * The application should potentially be configurable be able to have parts of the functionality included depending on focus  
 1. **Core Property Search** - Full app with all functionality
