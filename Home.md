@@ -12,9 +12,15 @@ Straw-man of how the different parts of the app.
 ![Concept Image](https://github.com/pogglethelesser/CMaps-Property-Viewer-Sandbox/blob/master/Concept_Content/Property_Viewer_Strawman.JPG?raw=true)
 
 Identified parts:
-* Type-ahead search box where user enters property address
-* Interactive context map that shows the property boundary, and potentially other points of interest (POI).
-* Core Property Info - section where core info about the selected property (or selected object) is displayed. Examples include:
+* **Type-ahead search box** - where user enters property address
+* **Interactive context map** - shows the property boundary, and potentially other points of interest (POI).  Stretch goal of having an option to display as the map as a full screen map. 
+* **Core Property Info** - section where core info about the selected property (or selected object) is displayed. Examples include:
 
 ![Core Datasets](https://github.com/pogglethelesser/CMaps-Property-Viewer-Sandbox/blob/master/Concept_Content/Property_Viewer_Core_Datasets.JPG?raw=true) 
 
+* **Intersecting features** - area displays info about objects that intersect the current selected property or object.  Default returned items should be relevant to the type of area the property is located in i.e. if the property is in an urban area, info on things like building consents, onsite 3 waters, planning zones, etc are displayed.  In rural areas things like land use consents, wells, etc are displayed.  The default types of features returned and how the data is rendered should be configurable.  A stretch goal for being able to let the user add or remove types of intersecting feature to return info about.  Also option to choose to display the features on the context map (or another map). 
+* **Nearby features** - area displays info about objects that are within the vicinity of the selected property or object.  As with intersecting features default items should be relevant to the type of area i.e. if the property is in an urban area, info on things like the closest bus stop, etc are displayed.  For rural areas, the closest telemetered rainfall site, etc. Results to be displayed in similar manner to intersecting features   
+
+## Objectives
+
+![Objectives](https://github.com/pogglethelesser/CMaps-Property-Viewer-Sandbox/blob/master/Concept_Content/Property_Viewer_Objectives.JPG?raw=true)
