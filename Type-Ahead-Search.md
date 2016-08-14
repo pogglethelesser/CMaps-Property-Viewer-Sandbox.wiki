@@ -3,12 +3,12 @@ This control makes ajax calls to a custom handler that acts as a restful service
 Service: http://canterburymaps.govt.nz/ViewerWebServices/Search.ashx
 
 ### Code
-**Controller Code:**  \\app\searchbox-controller.js
+**Controller Code:**  \\app\searchbox\searchbox-controller.js
 
 ### Dependencies
-**Settings:** \\app\app.core-searchSettings.js (lists the handler endpoint and default parameter settings).  
+**Settings:** \\app\searchbox\app.core-searchSettings.js (lists the handler endpoint and default parameter settings).  
 **Events:** \\app\app.core-events.js  
-**Template:** temTpl.html (currently listed in index.html as a script block).  
+**Template for dropdown list:** \\app\searchbox\itemTpl.html   
 **Proxy.ashx & Proxy.config:** handler that relays the service calls.  
 
 ### Known Issues
