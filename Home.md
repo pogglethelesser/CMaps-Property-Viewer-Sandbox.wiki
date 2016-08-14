@@ -9,7 +9,7 @@ Solution is built in Angular JS v1 utilising the [ESRI Angular API v2](http://es
 
 Straw-man of how the app could work.
 
-![Concept image.](CMaps-Property-Viewer-Sandbox/Concept_Content/Property_Viewer_Strawman.JPG)
+![Concept image.](https://github.com/pogglethelesser/CMaps-Property-Viewer-Sandbox/Concept_Content/Property_Viewer_Strawman.JPG)
 
 
 
